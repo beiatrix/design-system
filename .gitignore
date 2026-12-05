@@ -46,3 +46,7 @@ __screenshots__/
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+
+# Storybook
+*storybook.log
+storybook-static
